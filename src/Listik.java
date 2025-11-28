@@ -9,6 +9,10 @@ public class Listik implements Iterable<Integer> {
         listik.add(number);
     }
 
+    public Listik() {
+        listik = new ArrayList<>();
+    }
+
     @Override
     public Iterator<Integer> iterator() {
         return new IteratorListik(this);
