@@ -5,7 +5,7 @@ public class Listik implements Iterable<Integer> {
 
     private ArrayList<Integer> listik;
 
-    public void addNumber(int number) {
+    public void add(int number) {
         listik.add(number);
     }
 
