@@ -17,4 +17,8 @@ public class Listik implements Iterable<Integer> {
     public int size(){
         return listik.size();
     }
+
+    public int get(int index){
+        return listik.get(index);
+    }
 }
