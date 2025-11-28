@@ -134,6 +134,10 @@ public class MyLinkedList implements Iterable<Integer>{
         return new LinkedListIterator(this);
     }
 
+    public Node getHead() {
+        return head;
+    }
+
     public class Node{
         int value;
         Node next;
