@@ -2,7 +2,8 @@ import java.util.Iterator;
 
 public class Main {
     public static void main(String[] args) {
-        Listik listik = new Listik();
+        //region listik
+        /*Listik listik = new Listik();
         listik.add(4);
         listik.add(5);
         listik.add(1);
@@ -13,6 +14,21 @@ public class Main {
 
         while (iterator.hasNext()) {
             System.out.println(iterator.next());
+        }**/
+        //endregion
+        MyLinkedList linked =  new MyLinkedList();
+        linked.addFirst(10);
+        linked.addFirst(20);
+        linked.addFirst(30);
+        linked.addFirst(40);
+        linked.addFirst(50);
+
+        System.out.println(linked.toString());
+        LinkedListIterator iterator = new LinkedListIterator(linked);
+
+        while (iterator.hasNext()) {
+            System.out.println(iterator.next());
         }
+
     }
 }
